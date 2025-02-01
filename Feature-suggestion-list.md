@@ -15,7 +15,9 @@
 10. [ ] Create **an API endpoint** to expose tenant financial data.
 
 ### **Tenant and Property Management**
-11. [ ] Develop a **tenant registration system** with personal and banking details.
+[ ] 11. Develop a **tenant registration system** with personal and banking details.
+Extract initial tenant information from the excel file. Attributes: name, last-name, outbound-payment-info (iban, bank-name), inbound-payment-info (iban, bank-name)
+
 12. [ ] Implement a **unit/property management module** for different addresses.
 13. [ ] Add a **rent tracking feature** to monitor payments and outstanding balances.
 14. [ ] Generate **automated payment reminders** for due rent.
